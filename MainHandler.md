@@ -230,6 +230,9 @@ the main core of the module</p></div>
         print_queue_thread.join()
         exit(0)</code></pre>
 </details>
+
+***
+
 <h3>Methods</h3>
 <dl>
 <dt id="bftool.MainHandler.MainHandler.main"><code class="name flex">
@@ -314,6 +317,10 @@ specified processes and threads. To understand how it's arguments can be prepare
     exit(0)</code></pre>
 </details>
 </dd>
+
+***
+
+<dd>
 <dt id="bftool.MainHandler.MainHandler.print_queue_handler"><code class="name flex">
 <span>def <span class="ident">print_queue_handler</span></span>(<span>self)</span>
 </code></dt>
@@ -333,6 +340,9 @@ the results that the print_queue contains</p></div>
         print(self.__print_queue.get())</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.MainHandler.MainHandler.start_win32_process"><code class="name flex">
 <span>def <span class="ident">start_win32_process</span></span>(<span>self, process: multiprocessing.context.Process)</span>
 </code></dt>
@@ -361,6 +371,9 @@ the results that the print_queue contains</p></div>
 </dl>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
