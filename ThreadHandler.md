@@ -61,6 +61,7 @@ class ThreadHandler(threading.Thread):
 <span>(</span><span>wordlist_queue: <bound method BaseContext.Queue of <multiprocessing.context.DefaultContext object at 0x041B8A48>>, function_: function, print_queue: <bound method BaseContext.Queue of <multiprocessing.context.DefaultContext object at 0x041B8A48>>)</span>
 </code></dt>
 <dd>
+<dd>
 <div class="desc"><p>Independent Thread, that did not spawn a independent thread for each function execution as it is in self the thread
 that calls it, in other words, it is the equivalent of <code><a title="bftool.ProcessHandler" href="ProcessHandler">bftool.ProcessHandler</a></code> in arguments mode but without spawning
 an independent thread for each function call</p>
@@ -107,6 +108,9 @@ an independent thread for each function call</p>
 <ul class="hlist">
 <li>threading.Thread</li>
 </ul>
+
+***
+
 <h3>Methods</h3>
 <dl>
 <dt id="bftool.ThreadHandler.ThreadHandler.run"><code class="name flex">
@@ -136,6 +140,9 @@ an independent thread for each function call</p>
 </dl>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
