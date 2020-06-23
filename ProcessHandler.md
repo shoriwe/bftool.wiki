@@ -119,6 +119,7 @@ class ProcessHandler(multiprocessing.Process):
 <span>(</span><span>process_id: int, function_: function, wordlist_queue: <bound method BaseContext.Queue of <multiprocessing.context.DefaultContext object at 0x041B8A48>>, max_threads: int, mode: int, print_queue)</span>
 </code></dt>
 <dd>
+<dd>
 <div class="desc"><p>This class provide a high level API to handle the distribution of threads inside a independent process</p>
 <ul>
 <li>process_id: ID of the process</li>
@@ -221,6 +222,9 @@ class ProcessHandler(multiprocessing.Process):
 <li>multiprocessing.context.Process</li>
 <li>multiprocessing.process.BaseProcess</li>
 </ul>
+
+***
+
 <h3>Methods</h3>
 <dl>
 <dt id="bftool.ProcessHandler.ProcessHandler.run"><code class="name flex">
@@ -253,6 +257,9 @@ like this <code>threading.Thread(target=ProcessHandler.run, args=(*args, **kargs
 </dl>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
