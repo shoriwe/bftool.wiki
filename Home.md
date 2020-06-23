@@ -1,12 +1,3 @@
-# Welcome to the bftool wiki!
-
-
-I left an `HTML` [documentation](https://github.com/shoriwe/bftool/html) folder in feel free to download it a navigate it locally as Markdown doesn't support all the features that `HTML`.
-
-
-You can start [Here](Index)
-
-
 # BFTOOL
 [![Maintened](https://img.shields.io/badge/Maintained-Yes-green.svg)](https://github.com/shoriwe/bftool)
 [![Maintened](https://img.shields.io/badge/Pypi-Yes-blue.svg)](https://pypi.org/project/bftool-pkg-sulcud/)
@@ -15,3 +6,24 @@ You can start [Here](Index)
 [![Downloads](https://img.shields.io/pypi/dd/bftool-pkg-sulcud?color=green)](https://pypi.org/project/bftool-pkg-sulcud/)
 
 ![Logo](https://raw.githubusercontent.com/shoriwe/bftool/master/logo/logo_size_invert.jpg)
+
+# Welcome to the bftool wiki!
+
+
+I left an `HTML` [documentation](https://github.com/shoriwe/bftool/html) folder in feel free to download it a navigate it locally as Markdown doesn't support all the features that `HTML`.
+
+
+You can start [Here](Index)
+
+# Index
+### [Home](Home)
+### [Wiki](Index)
+### - [Index](Index)
+### - [ArgumentConstructor](ArgumentConstructor)
+### - [MainHandler](MainHandler)
+### - [Modes](Modes)
+### - [ProcessHandler](ProcessHandler)
+### - [ThreadHandler](ThreadHandler)
+### - [Types](Types)
+### - [WordlistHandler](WordlistHandler)
+### - [useful_functions](useful_functions)
