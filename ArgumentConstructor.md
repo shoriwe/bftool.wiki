@@ -131,6 +131,7 @@ class Arguments(object):
 <span>(</span><span>function_: collections.abc.Callable = None, script_path: str = None, function_name: str = None, wordlists_iterables: <a title="bftool.Types.IterableWordlists" href="Types#bftool.Types.IterableWordlists">IterableWordlists</a> = None, wordlists_pure_bruteforce_rules: <a title="bftool.Types.BruteforceWordlists" href="Types#bftool.Types.BruteforceWordlists">BruteforceWordlists</a> = None, wordlists_files: <a title="bftool.Types.FilesWordlists" href="Types#bftool.Types.FilesWordlists">FilesWordlists</a> = None, maximum_number_of_concurrent_processes: int = 1, maximum_number_of_process_threads: int = 1, fuzzing_mode: <module 'bftool.Modes' from 'C:\\Users\\low\\Documents\\GitHub\\bftool\\bftool\\Modes.py'> = 1)</span>
 </code></dt>
 <dd>
+<dd>
 <div class="desc"><p>Class that handles all the configuration of the the arguments that are going to be passed
 to <code><a title="bftool.MainHandler.MainHandler" href="MainHandler#bftool.MainHandler.MainHandler">MainHandler</a></code></p>
 <ul>
@@ -248,6 +249,9 @@ to <code><a title="bftool.MainHandler.MainHandler" href="MainHandler#bftool.Main
 </dl>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
