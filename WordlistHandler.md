@@ -86,6 +86,7 @@ class WordlistHandler(object):
 <span>class <span class="ident">WordlistHandler</span></span>
 </code></dt>
 <dd>
+<dd>
 <div class="desc"><p>This class provide a high level understanding on how the arguments are prepared and then read by the
 <code>MainHandler</code></p></div>
 <details class="source">
@@ -151,6 +152,9 @@ class WordlistHandler(object):
         except StopIteration:
             return None</code></pre>
 </details>
+
+***
+
 <h3>Methods</h3>
 <dl>
 <dt id="bftool.WordlistHandler.WordlistHandler.get"><code class="name flex">
@@ -178,6 +182,9 @@ class WordlistHandler(object):
         return None</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.WordlistHandler.WordlistHandler.pure_bruteforce_setup"><code class="name flex">
 <span>def <span class="ident">pure_bruteforce_setup</span></span>(<span>self, *args)</span>
 </code></dt>
@@ -203,6 +210,9 @@ to organize them by index or by argument name like <code><a title="bftool.Argume
         self.wordlists.append(bftool.Types.SpecialGenerator(bftool.pure_bruteforce_rule, rule))</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.WordlistHandler.WordlistHandler.setup"><code class="name flex">
 <span>def <span class="ident">setup</span></span>(<span>self)</span>
 </code></dt>
@@ -219,6 +229,9 @@ used by an iterator</p></div>
     self.__master_wordlist = bftool.custom_product(self.wordlists)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.WordlistHandler.WordlistHandler.wordlist_from_files"><code class="name flex">
 <span>def <span class="ident">wordlist_from_files</span></span>(<span>self, *args)</span>
 </code></dt>
@@ -244,6 +257,9 @@ organize them by index or by argument name like <code><a title="bftool.ArgumentC
         self.wordlists.append(bftool.Types.SpecialGenerator(bftool.read_file_lines, wordlist_path))</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.WordlistHandler.WordlistHandler.wordlist_from_iterable"><code class="name flex">
 <span>def <span class="ident">wordlist_from_iterable</span></span>(<span>self, *args)</span>
 </code></dt>
@@ -274,11 +290,15 @@ organize them by index or by argument name like <code><a title="bftool.ArgumentC
 </dl>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
 <ul></ul>
 </div>
+
 <ul id="index">
 <li><h3>Super-module</h3>
 <ul>
