@@ -329,6 +329,9 @@ def custom_product(iterables_: list, master=True):
     exit(0)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.cartesian_product"><code class="name flex">
 <span>def <span class="ident">cartesian_product</span></span>(<span>iterable_: <built-in function iter>, length: int, join=False)</span>
 </code></dt>
@@ -382,6 +385,9 @@ def custom_product(iterables_: list, master=True):
             break</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.custom_product"><code class="name flex">
 <span>def <span class="ident">custom_product</span></span>(<span>iterables_: list, master=True)</span>
 </code></dt>
@@ -431,6 +437,9 @@ def custom_product(iterables_: list, master=True):
         raise IndexError(&#34;Invalid number of arguments&#34;)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.expand_product"><code class="name flex">
 <span>def <span class="ident">expand_product</span></span>(<span>product: tuple) -> list</span>
 </code></dt>
@@ -471,6 +480,9 @@ def custom_product(iterables_: list, master=True):
     return result</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.get_arguments"><code class="name flex">
 <span>def <span class="ident">get_arguments</span></span>(<span>) -> <a title="bftool.ArgumentConstructor.Arguments" href="ArgumentConstructor#bftool.ArgumentConstructor.Arguments">Arguments</a></span>
 </code></dt>
@@ -532,6 +544,9 @@ the configurations provided by the user</li>
     return arguments</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.get_wordlist_from_path"><code class="name flex">
 <span>def <span class="ident">get_wordlist_from_path</span></span>(<span>wordlist_path: str) -> map</span>
 </code></dt>
@@ -564,6 +579,9 @@ the configurations provided by the user</li>
     return content</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.get_wordlists_from_paths"><code class="name flex">
 <span>def <span class="ident">get_wordlists_from_paths</span></span>(<span>wordlists_paths: tuple) -> <built-in function iter></span>
 </code></dt>
@@ -594,6 +612,9 @@ the configurations provided by the user</li>
         yield get_wordlist_from_path(wordlist_path)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.import_function_from_script"><code class="name flex">
 <span>def <span class="ident">import_function_from_script</span></span>(<span>script_path: str, function_name: str)</span>
 </code></dt>
@@ -626,6 +647,9 @@ the configurations provided by the user</li>
     return getattr(module, function_name)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.import_module_from_path"><code class="name flex">
 <span>def <span class="ident">import_module_from_path</span></span>(<span>main_py_path: str) -> module</span>
 </code></dt>
@@ -660,6 +684,9 @@ the configurations provided by the user</li>
     return importlib.import_module(module_name, main_py_path)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.pure_bruteforce_rule"><code class="name flex">
 <span>def <span class="ident">pure_bruteforce_rule</span></span>(<span>rule: str)</span>
 </code></dt>
@@ -706,6 +733,9 @@ the configurations provided by the user</li>
             yield &#34;&#34;.join(word)</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.read_file_lines"><code class="name flex">
 <span>def <span class="ident">read_file_lines</span></span>(<span>file_path: str)</span>
 </code></dt>
@@ -738,6 +768,9 @@ the configurations provided by the user</li>
     file_object.close()</code></pre>
 </details>
 </dd>
+
+***
+
 <dt id="bftool.useful_functions.wordlist_divider"><code class="name flex">
 <span>def <span class="ident">wordlist_divider</span></span>(<span>wordlist: tuple, step: int) -> tuple</span>
 </code></dt>
@@ -782,6 +815,9 @@ the configurations provided by the user</li>
 <section>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
