@@ -25,35 +25,35 @@ from .useful_functions import arguments_queue_handler</code></pre>
 <section>
 <h2 class="section-title" id="header-submodules">Sub-modules</h2>
 <dl>
-<dt><code class="name"><a title="bftool.ArgumentConstructor" href="ArgumentConstructor.html">bftool.ArgumentConstructor</a></code></dt>
+<dt><code class="name"><a title="bftool.ArgumentConstructor" href="ArgumentConstructor">bftool.ArgumentConstructor</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.MainHandler" href="MainHandler.html">bftool.MainHandler</a></code></dt>
+<dt><code class="name"><a title="bftool.MainHandler" href="MainHandler">bftool.MainHandler</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.Modes" href="Modes.html">bftool.Modes</a></code></dt>
+<dt><code class="name"><a title="bftool.Modes" href="Modes">bftool.Modes</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.ProcessHandler" href="ProcessHandler.html">bftool.ProcessHandler</a></code></dt>
+<dt><code class="name"><a title="bftool.ProcessHandler" href="ProcessHandler">bftool.ProcessHandler</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.ThreadHandler" href="ThreadHandler.html">bftool.ThreadHandler</a></code></dt>
+<dt><code class="name"><a title="bftool.ThreadHandler" href="ThreadHandler">bftool.ThreadHandler</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.Types" href="Types.html">bftool.Types</a></code></dt>
+<dt><code class="name"><a title="bftool.Types" href="Types">bftool.Types</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.WordlistHandler" href="WordlistHandler.html">bftool.WordlistHandler</a></code></dt>
+<dt><code class="name"><a title="bftool.WordlistHandler" href="WordlistHandler">bftool.WordlistHandler</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
-<dt><code class="name"><a title="bftool.useful_functions" href="useful_functions.html">bftool.useful_functions</a></code></dt>
+<dt><code class="name"><a title="bftool.useful_functions" href="useful_functions">bftool.useful_functions</a></code></dt>
 <dd>
 <div class="desc"></div>
 </dd>
@@ -74,14 +74,14 @@ from .useful_functions import arguments_queue_handler</code></pre>
 <ul id="index">
 <li><h3><a href="#header-submodules">Sub-modules</a></h3>
 <ul>
-<li><code><a title="bftool.ArgumentConstructor" href="ArgumentConstructor.html">bftool.ArgumentConstructor</a></code></li>
-<li><code><a title="bftool.MainHandler" href="MainHandler.html">bftool.MainHandler</a></code></li>
-<li><code><a title="bftool.Modes" href="Modes.html">bftool.Modes</a></code></li>
-<li><code><a title="bftool.ProcessHandler" href="ProcessHandler.html">bftool.ProcessHandler</a></code></li>
-<li><code><a title="bftool.ThreadHandler" href="ThreadHandler.html">bftool.ThreadHandler</a></code></li>
-<li><code><a title="bftool.Types" href="Types.html">bftool.Types</a></code></li>
-<li><code><a title="bftool.WordlistHandler" href="WordlistHandler.html">bftool.WordlistHandler</a></code></li>
-<li><code><a title="bftool.useful_functions" href="useful_functions.html">bftool.useful_functions</a></code></li>
+<li><code><a title="bftool.ArgumentConstructor" href="ArgumentConstructor">bftool.ArgumentConstructor</a></code></li>
+<li><code><a title="bftool.MainHandler" href="MainHandler">bftool.MainHandler</a></code></li>
+<li><code><a title="bftool.Modes" href="Modes">bftool.Modes</a></code></li>
+<li><code><a title="bftool.ProcessHandler" href="ProcessHandler">bftool.ProcessHandler</a></code></li>
+<li><code><a title="bftool.ThreadHandler" href="ThreadHandler">bftool.ThreadHandler</a></code></li>
+<li><code><a title="bftool.Types" href="Types">bftool.Types</a></code></li>
+<li><code><a title="bftool.WordlistHandler" href="WordlistHandler">bftool.WordlistHandler</a></code></li>
+<li><code><a title="bftool.useful_functions" href="useful_functions">bftool.useful_functions</a></code></li>
 </ul>
 </li>
 </ul>
