@@ -10,7 +10,7 @@
 # Welcome to the bftool wiki!
 
 
-I left an `HTML` [documentation](https://github.com/shoriwe/documentation/bftool/html) folder in case you feel the markdown version is to ugly, feel free to download it and navigate it locally as Markdown doesn't support all the features that `HTML` does.
+I left an `HTML` [documentation](https://github.com/shoriwe/bftool/tree/master/documentation/html/bftool) folder in case you feel the markdown version is to ugly, feel free to download it and navigate it locally as Markdown doesn't support all the features that `HTML` does.
 
 
 You can start [Here](Index)
