@@ -233,12 +233,12 @@ the main core of the module</p></div>
 <h3>Methods</h3>
 <dl>
 <dt id="bftool.MainHandler.MainHandler.main"><code class="name flex">
-<span>def <span class="ident">main</span></span>(<span>self, arguments: <a title="bftool.ArgumentConstructor.Arguments" href="ArgumentConstructor.html#bftool.ArgumentConstructor.Arguments">Arguments</a> = None)</span>
+<span>def <span class="ident">main</span></span>(<span>self, arguments: <a title="bftool.ArgumentConstructor.Arguments" href="ArgumentConstructor#bftool.ArgumentConstructor.Arguments">Arguments</a> = None)</span>
 </code></dt>
 <dd>
 <div class="desc"><p>This function activates the MainHandler, It distributes the function in the
 specified processes and threads. To understand how it's arguments can be prepared, please check
-<code><a title="bftool.ArgumentConstructor.Arguments" href="ArgumentConstructor.html#bftool.ArgumentConstructor.Arguments">Arguments</a></code></p>
+<code><a title="bftool.ArgumentConstructor.Arguments" href="ArgumentConstructor#bftool.ArgumentConstructor.Arguments">Arguments</a></code></p>
 <h2 id="arguments">Arguments</h2>
 <ul>
 <li>arguments: bftool.ArgumentConstructor.Arguments</li>
@@ -369,7 +369,7 @@ the results that the print_queue contains</p></div>
 <ul id="index">
 <li><h3>Super-module</h3>
 <ul>
-<li><code><a title="bftool" href="index.html">bftool</a></code></li>
+<li><code><a title="bftool" href="index">bftool</a></code></li>
 </ul>
 </li>
 <li><h3><a href="#header-classes">Classes</a></h3>
