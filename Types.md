@@ -90,6 +90,9 @@ class ExpandableTuple(tuple):
 <li>typing.Generic</li>
 </ul>
 </dd>
+
+***
+
 <dt id="bftool.Types.ExpandableTuple"><code class="flex name class">
 <span>class <span class="ident">ExpandableTuple</span></span>
 <span>(</span><span>iterable=())</span>
@@ -115,6 +118,9 @@ module please leave it</p></div>
 <li>builtins.tuple</li>
 </ul>
 </dd>
+
+***
+
 <dt id="bftool.Types.FilesWordlists"><code class="flex name class">
 <span>class <span class="ident">FilesWordlists</span></span>
 <span>(</span><span>...)</span>
@@ -136,6 +142,9 @@ module please leave it</p></div>
 <li>typing.Generic</li>
 </ul>
 </dd>
+
+***
+
 <dt id="bftool.Types.IterableWordlists"><code class="flex name class">
 <span>class <span class="ident">IterableWordlists</span></span>
 <span>(</span><span>...)</span>
@@ -157,6 +166,9 @@ module please leave it</p></div>
 <li>typing.Generic</li>
 </ul>
 </dd>
+
+***
+
 <dt id="bftool.Types.SpecialGenerator"><code class="flex name class">
 <span>class <span class="ident">SpecialGenerator</span></span>
 <span>(</span><span>generator_function, *args)</span>
@@ -194,6 +206,9 @@ original state</p>
 </dl>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
