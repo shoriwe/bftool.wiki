@@ -66,6 +66,9 @@ from .useful_functions import arguments_queue_handler</code></pre>
 <section>
 </section>
 </article>
+
+***
+
 <nav id="sidebar">
 <h1>Index</h1>
 <div class="toc">
