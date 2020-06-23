@@ -128,11 +128,11 @@ class Arguments(object):
 <dl>
 <dt id="bftool.ArgumentConstructor.Arguments"><code class="flex name class">
 <span>class <span class="ident">Arguments</span></span>
-<span>(</span><span>function_: collections.abc.Callable = None, script_path: str = None, function_name: str = None, wordlists_iterables: <a title="bftool.Types.IterableWordlists" href="Types.html#bftool.Types.IterableWordlists">IterableWordlists</a> = None, wordlists_pure_bruteforce_rules: <a title="bftool.Types.BruteforceWordlists" href="Types.html#bftool.Types.BruteforceWordlists">BruteforceWordlists</a> = None, wordlists_files: <a title="bftool.Types.FilesWordlists" href="Types.html#bftool.Types.FilesWordlists">FilesWordlists</a> = None, maximum_number_of_concurrent_processes: int = 1, maximum_number_of_process_threads: int = 1, fuzzing_mode: <module 'bftool.Modes' from 'C:\\Users\\low\\Documents\\GitHub\\bftool\\bftool\\Modes.py'> = 1)</span>
+<span>(</span><span>function_: collections.abc.Callable = None, script_path: str = None, function_name: str = None, wordlists_iterables: <a title="bftool.Types.IterableWordlists" href="Types#bftool.Types.IterableWordlists">IterableWordlists</a> = None, wordlists_pure_bruteforce_rules: <a title="bftool.Types.BruteforceWordlists" href="Types#bftool.Types.BruteforceWordlists">BruteforceWordlists</a> = None, wordlists_files: <a title="bftool.Types.FilesWordlists" href="Types#bftool.Types.FilesWordlists">FilesWordlists</a> = None, maximum_number_of_concurrent_processes: int = 1, maximum_number_of_process_threads: int = 1, fuzzing_mode: <module 'bftool.Modes' from 'C:\\Users\\low\\Documents\\GitHub\\bftool\\bftool\\Modes.py'> = 1)</span>
 </code></dt>
 <dd>
 <div class="desc"><p>Class that handles all the configuration of the the arguments that are going to be passed
-to <code><a title="bftool.MainHandler.MainHandler" href="MainHandler.html#bftool.MainHandler.MainHandler">MainHandler</a></code></p>
+to <code><a title="bftool.MainHandler.MainHandler" href="MainHandler#bftool.MainHandler.MainHandler">MainHandler</a></code></p>
 <ul>
 <li>function_: The function object to be used</li>
 <li>script_path: The script path with the source code of the wanted function (Incompatible with <code>function_</code>)</li>
@@ -256,7 +256,7 @@ to <code><a title="bftool.MainHandler.MainHandler" href="MainHandler.html#bftool
 <ul id="index">
 <li><h3>Super-module</h3>
 <ul>
-<li><code><a title="bftool" href="index.html">bftool</a></code></li>
+<li><code><a title="bftool" href="index">bftool</a></code></li>
 </ul>
 </li>
 <li><h3><a href="#header-classes">Classes</a></h3>
